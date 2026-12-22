@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Quadrants</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Login Button -->
+    <button id="topLoginBtn">Login</button>
+
+    <!-- Login Popup -->
+    <div id="modalOverlay">
+
+        <div class="loginBox">
+            <h2>Login</h2>
+
+            <form id="loginForm">
+
+                <label>Username:</label>
+                <input type="text" placeholder="Enter username" required>
+
+                <label>Password:</label>
+                <input type="password" placeholder="Enter password" required>
+
+                <button type="submit" id="submitLoginBtn">
+                    Login
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Four Color Quadrants -->
+    <div class="container">
+
+        <div class="colorBox" data-color="red">
+            Red
+        </div>
+
+        <div class="colorBox" data-color="green">
+            Green
+        </div>
+
+        <div class="colorBox" data-color="yellow">
+            Yellow
+        </div>
+
+        <div class="colorBox" data-color="blue">
+            Blue
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
